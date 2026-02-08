@@ -1,0 +1,228 @@
+{
+  "tweets": [
+    {
+      "id": "1",
+      "user": {
+        "id": "user1",
+        "name": "EXPO",
+        "username": "expo",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1676741952014897152/j5t0mY_I_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/3225610602/1689086170/1500x500",
+        "bio": "Coffee enthusiast and tech lover. Exploring the world one cup at a time.",
+        "joined_date": "2022-05-14",
+        "location": "San Francisco, CA",
+        "followers_count": 350,
+        "following_count": 180
+      },
+      "content": "🥳 Today we're announcing the release of 𝝠 Expo SDK 51! The focus of this release is building foundations for the future, but there is plenty you can take advantage of today.",
+      "timestamp": "2024-09-07T10:15:00Z",
+      "likes": 120,
+      "retweets": 30,
+      "replies": 15,
+      "mentions": ["user2"],
+      "hashtags": ["ReactNative"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://expo.dev/static/changelog/2024-05-07/og-image.png"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": "user2",
+        "name": "Jane Smith",
+        "username": "jane_smith",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1833396791402000384/vdX94BMX_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/1784539399864401921/1719469905/1500x500",
+        "bio": "Movie buff and aspiring filmmaker. Sharing my journey in the world of cinema.",
+        "joined_date": "2021-08-22",
+        "location": "Los Angeles, CA",
+        "followers_count": 500,
+        "following_count": 220
+      },
+      "content": "Excited for the new movie release this weekend! 🎬 #MovieNight",
+      "timestamp": "2024-09-07T11:00:00Z",
+      "likes": 95,
+      "retweets": 40,
+      "replies": 10,
+      "mentions": [],
+      "hashtags": ["MovieNight"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://static1.cbrimages.com/wordpress/wp-content/uploads/2019/08/Tony-Stark-Back-In-The-Past-Iron-Man-1.jpg?q=50&fit=crop&w=1100&h=618&dpr=1.5"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": "user3",
+        "name": "Alice Johnson",
+        "username": "alice_johnson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/965724950056218624/BSWiM_0a_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/176379217/1725555821/1500x500",
+        "bio": "Travel enthusiast and food lover. Capturing moments from around the globe.",
+        "joined_date": "2023-01-30",
+        "location": "New York, NY",
+        "followers_count": 420,
+        "following_count": 200
+      },
+      "content": "Looking forward to the weekend getaway! 🌄 #Travel",
+      "timestamp": "2024-09-07T12:30:00Z",
+      "likes": 150,
+      "retweets": 60,
+      "replies": 25,
+      "mentions": ["user1"],
+      "hashtags": ["Travel"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.hindustantimes.com/img/2023/01/10/550x309/While-the-past-year-was-about-revenge-and-revival-_1673351689949.jpg"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": "user4",
+        "name": "Michael Lee",
+        "username": "michael_lee",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1361943353193943040/QNaebEsk_400x400.png",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/21272440/1694010417/1500x500",
+        "bio": "Tech enthusiast and startup founder. Passionate about innovation.",
+        "joined_date": "2020-12-05",
+        "location": "Seattle, WA",
+        "followers_count": 600,
+        "following_count": 250
+      },
+      "content": "Just launched a new app! Check it out! 🚀 #Tech",
+      "timestamp": "2024-09-07T14:00:00Z",
+      "likes": 200,
+      "retweets": 75,
+      "replies": 40,
+      "mentions": ["user5"],
+      "hashtags": ["Tech"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://cdn.sanity.io/images/siias52v/production/235ce43e9c746a80b2df06cebbdbc1ab94e95857-2400x1350.png?auto=format&fit=max&q=75&w=1800"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": "user5",
+        "name": "Emily Davis",
+        "username": "emily_davis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1776530035194945536/7qkAWFEf_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/1515353759836405763/1692983745/1500x500",
+        "bio": "Fitness trainer and health coach. Helping you achieve your goals.",
+        "joined_date": "2019-03-20",
+        "location": "Austin, TX",
+        "followers_count": 800,
+        "following_count": 300
+      },
+      "content": "New workout routine available on my website! 💪 #Fitness",
+      "timestamp": "2024-09-07T15:30:00Z",
+      "likes": 180,
+      "retweets": 50,
+      "replies": 20,
+      "mentions": ["user4"],
+      "hashtags": ["Fitness"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/GXSfrLgWoAECNow?format=jpg&name=900x900"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": "user6",
+        "name": "Sophia Green",
+        "username": "sophia_green",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1833913250284453888/CKFzn2Ti_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/1573216104100417536/1681210125/1500x500",
+        "bio": "Food critic and culinary expert. Exploring the best dining spots.",
+        "joined_date": "2022-07-18",
+        "location": "Chicago, IL",
+        "followers_count": 400,
+        "following_count": 150
+      },
+      "content": "Just reviewed the new Italian restaurant in town! 🍝 #Foodie",
+      "timestamp": "2024-09-07T16:45:00Z",
+      "likes": 130,
+      "retweets": 55,
+      "replies": 18,
+      "mentions": [],
+      "hashtags": ["Foodie"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/profile_banners/1264788474/1691131542/1500x500"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": "user7",
+        "name": "Daniel Kim",
+        "username": "daniel_kim",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1773315420378058752/Ix3N3l0-_400x400.jpg",
+        "banner_image_url": "https://pbs.twimg.com/profile_banners/1523078664124088320/1718896599/1500x500",
+        "bio": "Entrepreneur and motivational speaker. Inspiring others to achieve greatness.",
+        "joined_date": "2021-09-10",
+        "location": "Denver, CO",
+        "followers_count": 750,
+        "following_count": 275
+      },
+      "content": "Sharing some tips on productivity in my latest blog post. 📈 #Motivation",
+      "timestamp": "2024-09-07T17:30:00Z",
+      "likes": 210,
+      "retweets": 80,
+      "replies": 30,
+      "mentions": ["user8"],
+      "hashtags": ["Motivation"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/GXQsHUHXYAECYsH?format=jpg&name=large"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": "user8",
+        "name": "Laura Perez",
+        "username": "laura_perez",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1697763257723895808/c17dXzGV_400x400.jpg",
+        "banner_image_url": "https://example.com/banner8.jpg",
+        "bio": "Graphic designer and creative thinker. Turning ideas into visual art.",
+        "joined_date": "2022-03-14",
+        "location": "Miami, FL",
+        "followers_count": 520,
+        "following_count": 200
+      },
+      "content": "Just wrapped up a new design project! 🎨 #DesignLife",
+      "timestamp": "2024-09-07T18:15:00Z",
+      "likes": 160,
+      "retweets": 65,
+      "replies": 22,
+      "mentions": ["user9"],
+      "hashtags": ["DesignLife"],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://pbs.twimg.com/media/GXShxcvWoAUpWDn?format=jpg&name=large"
+        }
+      ]
+    }
+  ]
+}
