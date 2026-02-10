@@ -1,34 +1,6 @@
 {
   "tweets": [
     {
-      "id": "1",
-      "user": {
-        "id": "user1",
-        "name": "EXPO",
-        "username": "expo",
-        "profile_image_url": "https://pbs.twimg.com/profile_images/1676741952014897152/j5t0mY_I_400x400.jpg",
-        "banner_image_url": "https://pbs.twimg.com/profile_banners/3225610602/1689086170/1500x500",
-        "bio": "Coffee enthusiast and tech lover. Exploring the world one cup at a time.",
-        "joined_date": "2022-05-14",
-        "location": "San Francisco, CA",
-        "followers_count": 350,
-        "following_count": 180
-      },
-      "content": "🥳 Today we're announcing the release of 𝝠 Expo SDK 51! The focus of this release is building foundations for the future, but there is plenty you can take advantage of today.",
-      "timestamp": "2024-09-07T10:15:00Z",
-      "likes": 120,
-      "retweets": 30,
-      "replies": 15,
-      "mentions": ["user2"],
-      "hashtags": ["ReactNative"],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://expo.dev/static/changelog/2024-05-07/og-image.png"
-        }
-      ]
-    },
-    {
       "id": "2",
       "user": {
         "id": "user2",
@@ -165,62 +137,6 @@
         {
           "type": "image",
           "url": "https://pbs.twimg.com/profile_banners/1264788474/1691131542/1500x500"
-        }
-      ]
-    },
-    {
-      "id": "7",
-      "user": {
-        "id": "user7",
-        "name": "Daniel Kim",
-        "username": "daniel_kim",
-        "profile_image_url": "https://pbs.twimg.com/profile_images/1773315420378058752/Ix3N3l0-_400x400.jpg",
-        "banner_image_url": "https://pbs.twimg.com/profile_banners/1523078664124088320/1718896599/1500x500",
-        "bio": "Entrepreneur and motivational speaker. Inspiring others to achieve greatness.",
-        "joined_date": "2021-09-10",
-        "location": "Denver, CO",
-        "followers_count": 750,
-        "following_count": 275
-      },
-      "content": "Sharing some tips on productivity in my latest blog post. 📈 #Motivation",
-      "timestamp": "2024-09-07T17:30:00Z",
-      "likes": 210,
-      "retweets": 80,
-      "replies": 30,
-      "mentions": ["user8"],
-      "hashtags": ["Motivation"],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://pbs.twimg.com/media/GXQsHUHXYAECYsH?format=jpg&name=large"
-        }
-      ]
-    },
-    {
-      "id": "8",
-      "user": {
-        "id": "user8",
-        "name": "Laura Perez",
-        "username": "laura_perez",
-        "profile_image_url": "https://pbs.twimg.com/profile_images/1697763257723895808/c17dXzGV_400x400.jpg",
-        "banner_image_url": "https://example.com/banner8.jpg",
-        "bio": "Graphic designer and creative thinker. Turning ideas into visual art.",
-        "joined_date": "2022-03-14",
-        "location": "Miami, FL",
-        "followers_count": 520,
-        "following_count": 200
-      },
-      "content": "Just wrapped up a new design project! 🎨 #DesignLife",
-      "timestamp": "2024-09-07T18:15:00Z",
-      "likes": 160,
-      "retweets": 65,
-      "replies": 22,
-      "mentions": ["user9"],
-      "hashtags": ["DesignLife"],
-      "media": [
-        {
-          "type": "image",
-          "url": "https://pbs.twimg.com/media/GXShxcvWoAUpWDn?format=jpg&name=large"
         }
       ]
     }

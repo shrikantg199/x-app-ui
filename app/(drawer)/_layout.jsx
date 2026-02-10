@@ -1,18 +1,16 @@
-import {  StyleSheet, TouchableOpacity } from "react-native";
-import React from "react";
 import { Drawer } from "expo-router/drawer";
+import { StyleSheet, TouchableOpacity } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 
-import CustomDrawer from "../../components/CustomDrawer";
 import {
-  Entypo,
   Feather,
   FontAwesome,
   FontAwesome6,
   Ionicons,
   MaterialCommunityIcons,
-  Octicons,
+  Octicons
 } from "@expo/vector-icons";
+import CustomDrawer from "../../components/CustomDrawer";
 const DrawerLayout = () => {
   return (
     <GestureHandlerRootView className="flex-1">
@@ -29,7 +27,6 @@ const DrawerLayout = () => {
           options={{
             drawerLabel: "Home",
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -48,7 +45,6 @@ const DrawerLayout = () => {
             drawerLabel: "Profile",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -68,7 +64,6 @@ const DrawerLayout = () => {
             drawerLabel: "Premium",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -84,7 +79,6 @@ const DrawerLayout = () => {
             drawerLabel: "Bookmarks",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -100,7 +94,6 @@ const DrawerLayout = () => {
             drawerLabel: "Lists",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -116,7 +109,6 @@ const DrawerLayout = () => {
             drawerLabel: "Spaces",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },
@@ -132,7 +124,6 @@ const DrawerLayout = () => {
             drawerLabel: "Monetisation",
             headerShown: false,
             drawerLabelStyle: {
-              marginHorizontal: -20,
               alignItems: "center",
               fontSize: 18,
             },

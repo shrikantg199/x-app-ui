@@ -1,20 +1,18 @@
 import {
-  FlatList,
-  Image,
-  Modal,
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
-} from "react-native";
-import React, { memo } from "react";
-import data from "../../data.json";
-import {
-  AntDesign,
-  Feather,
-  FontAwesome,
-  FontAwesome6,
+    AntDesign,
+    Feather,
+    FontAwesome,
+    FontAwesome6,
 } from "@expo/vector-icons";
+import { memo } from "react";
+import {
+    FlatList,
+    Image,
+    StyleSheet,
+    Text,
+    View
+} from "react-native";
+import data from "../../data.json";
 const Posts = memo(({ route }) => {
   const { name } = route.params;
   console.log(name);
@@ -59,7 +57,7 @@ const Posts = memo(({ route }) => {
                 {/* Reactions */}
                 <View className="flex-row justify-between w-full my-3 px-2 mt-2">
                   <View className="flex flex-row gap-1 items-center">
-                    <AntDesign name="message1" size={18} color="gray" />
+                    <AntDesign name="message" size={18} color="gray" />
                     <Text className="text-gray-500">{item.replies}</Text>
                   </View>
                   <View className="flex flex-row gap-1 items-center">
@@ -73,7 +71,7 @@ const Posts = memo(({ route }) => {
                   <View>
                     <Feather name="bookmark" size={18} color="gray" />
                   </View>
-                  <AntDesign name="sharealt" size={18} color="gray" />
+                  <AntDesign name="share-alt" size={18} color="gray" />
                 </View>
               </View>
 

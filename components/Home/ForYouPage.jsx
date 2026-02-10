@@ -1,21 +1,19 @@
-import {
-  ActivityIndicator,
-  Animated,
-  FlatList,
-  Image,
-  Modal,
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
-} from "react-native";
-import React, { useState } from "react";
-import data from "../../data.json";
 import AntDesign from "@expo/vector-icons/AntDesign";
 import Feather from "@expo/vector-icons/Feather";
-import FontAwesome6 from "@expo/vector-icons/FontAwesome6";
 import FontAwesome from "@expo/vector-icons/FontAwesome";
+import FontAwesome6 from "@expo/vector-icons/FontAwesome6";
 import { Tabs, useRouter } from "expo-router";
+import { useState } from "react";
+import {
+    FlatList,
+    Image,
+    Modal,
+    StyleSheet,
+    Text,
+    TouchableOpacity,
+    View
+} from "react-native";
+import data from "../../data.json";
 import CreatePost from "../CreatePost";
 
 const ForYouPage = () => {
@@ -106,7 +104,7 @@ const ForYouPage = () => {
               {/* Reactions */}
               <View className="flex-row justify-between w-full my-3 px-2 mt-2">
                 <View className="flex flex-row gap-1 items-center">
-                  <AntDesign name="message1" size={18} color="gray" />
+                  <AntDesign name="message" size={18} color="gray" />
                   <Text className="text-gray-500">{item.replies}</Text>
                 </View>
                 <View className="flex flex-row gap-1 items-center">
@@ -120,7 +118,7 @@ const ForYouPage = () => {
                 <View>
                   <Feather name="bookmark" size={18} color="gray" />
                 </View>
-                <AntDesign name="sharealt" size={18} color="gray" />
+                <AntDesign name="share-alt" size={18} color="gray" />
               </View>
             </View>
 
